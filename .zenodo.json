@@ -18,7 +18,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "WASH in schools", "water supply", "sanitation", "solid waste", "school census", "Piracema", "Minas Gerais", "Brazil"],
-  "version": "0.0.1",
+  "version": "0.0.2",
   "communities": [
     {
       "identifier": "openwashdata"

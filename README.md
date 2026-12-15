@@ -1163,6 +1163,6 @@ citation("waschoolpiracema")
 #>     url = {https://github.com/openwashdata/waschoolpiracema},
 #>     abstract = {The main goal of this study was to describe the profile of schools from the basic education system in the municipality of Piracema (Minas Gerais, Brazil). Moreover, we also aimed to compare the characteristics of schools, with a special concern to WASH, pre- (2020), peri- (2021) and post-COVID-19 pandemic (2022) to evaluate to what extend schools in Piracema made progress in providing WASH since the beginning of the COVID-19 pandemic. This study is a sub-project of a PhD project and an initial study comparing the BNSC from 2020 and 2021 has already been conducted and published by the author of this project (for more details see references). Findings will be essential for the next phase of the research, which will be the collection of primary data in schools in the municipality of Piracema through qualitative methods (interviews, on-spot observations and art-based research).},
 #>     keywords = {open data,washdata,WASH in schools,water supply,sanitation,solid waste,school census,Piracema,Minas Gerais,Brazil,brazil,opendata,openwashdata,piracema,r,wash},
-#>     version = {0.0.1},
+#>     version = {0.0.2},
 #>   }
 ```
