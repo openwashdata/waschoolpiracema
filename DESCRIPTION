@@ -1,6 +1,6 @@
 Package: waschoolpiracema
 Title: WASH in Schools in Piracema, Brazil
-Version: 0.0.1
+Version: 0.0.2
 Authors@R: c(
     person("Alexis", "Tabin", , "alexis.tabin@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0009-0004-4908-9250")),
@@ -18,7 +18,7 @@ Depends:
 LazyData: true
 Language: en-GB
 Config/Needs/website: rmarkdown, dplyr, knitr, readr, stringr, gt, kableExtra, ggplot2, tidyr, scales, brand.yml
-Date: 2024-07-09
+Date: 2026-12-15
 URL: https://github.com/openwashdata/waschoolpiracema
 BugReports: https://github.com/openwashdata/waschoolpiracema/issues
 X-schema.org-keywords: open data, washdata, WASH in schools, water supply, sanitation, solid waste, school census, Piracema, Minas Gerais, Brazil
